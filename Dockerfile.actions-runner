@@ -18,7 +18,7 @@ ARG KUBECTL_VERSION=1.37.3
 ARG KIND_VERSION=0.33.0
 # https://github.com/helm/helm/releases
 # renovate: datasource=github-releases depName=helm/helm
-ARG HELM_VERSION=4.3.2
+ARG HELM_VERSION=4.3.3
 # https://github.com/cli/cli/releases
 # renovate: datasource=github-releases depName=cli/cli
 ARG GH_VERSION=2.106.1
