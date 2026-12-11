@@ -9,7 +9,7 @@ ARG SPIFFE_HELPER_VERSION=0.12.4
 ARG SPIFFE_AWS_ASSUME_ROLE_VERSION=0.0.1-alpha4
 # https://docs.aws.amazon.com/rolesanywhere/latest/userguide/credential-helper.html
 # renovate: datasource=github-releases depName=aws/rolesanywhere-credential-helper
-ARG ROLESANYWHERE_VERSION=1.8.6
+ARG ROLESANYWHERE_VERSION=1.8.7
 # https://github.com/square/certigo/releases
 # renovate: datasource=github-releases depName=square/certigo
 ARG CERTIGO_VERSION=1.18.2
