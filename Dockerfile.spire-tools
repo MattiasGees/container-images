@@ -1,6 +1,6 @@
 # https://github.com/spiffe/spire/releases
 # renovate: datasource=docker depName=ghcr.io/spiffe/spire-server
-ARG SPIRE_VERSION=1.16.0
+ARG SPIRE_VERSION=1.16.1
 # https://github.com/spiffe/spiffe-helper/releases
 # renovate: datasource=github-releases depName=spiffe/spiffe-helper
 ARG SPIFFE_HELPER_VERSION=0.12.4
